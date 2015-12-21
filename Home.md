@@ -4,7 +4,7 @@
 Librairie permettant de réguler des traitements sur le serveur.
 ##### Famille
 Librairie
-##### Caratéristique
+##### Caractéristique
 - ![](wiki/attachments/lightbulb.gif) aspect
 - ![](wiki/attachments/lightbulb.gif) security
 - ![](wiki/attachments/lightbulb.gif) workflow
